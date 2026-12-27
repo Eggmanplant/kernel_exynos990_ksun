@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # global properties
 properties() { '
-kernel.string=x1s KernelSU Next + NoMount
+kernel.string=x1s KernelSU Next
 do.devicecheck=1
 do.modules=0
 do.systemless=1
